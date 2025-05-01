@@ -44,9 +44,9 @@ I need a app that would show a map and a trend for a selected characteristic, th
 http://lab-10-final-zuruakpa.streamlit.app
 
 ## Discussion:
-
-
+In this lab, I was able to understand how to make use of AI to generate code for app creation and modification. I ran into a few issues with the error code, and had to go back and forth with my AI a few time, but was able to get my app running. 
+The code had to be modified to read the given header columns in the Excel file and plotly and other libraries had to be installed to run the code successfully.
 
 ## Conclusion
-This lab really helped me understand the usefulness of AI and how it can help in programming and code error correctrion. I learnt how to ask AI to generate codes and troubleshoot them, and how to programm apps to access given codes and databases
+This lab really helped me understand the usefulness of AI and how it can help in programming and code error correction. I learnt how to ask AI to generate codes and troubleshoot them, and how to program apps to access given codes and databases
 
